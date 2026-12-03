@@ -4,7 +4,7 @@
 
 # Hi there 👋, I'm Kirti Malik
 
-### Full Stack Developer | MERN · NestJS · TypeScript | AWS
+### Full Stack Developer | MERN 
 
 ---
 
